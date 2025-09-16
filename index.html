@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Web Fib</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    label { display:block; margin-top:10px; }
+    button { margin-top:10px; }
+    pre { background:#f5f5f5; padding:10px; }
+  </style>
+</head>
+<body>
+  <h1>Web Fib — Fibonacci sequence explorer</h1>
+  <p>Choose a mode and get Fibonacci numbers either by count or by maximum value.</p>
+
+  <div>
+    <h2>By count</h2>
+    <label>n: <input id="count_n" type="number" value="10" min="0" step="1"></label>
+    <button id="count_btn">Get first n Fibonacci numbers</button>
+    <pre id="count_out"></pre>
+  </div>
+
+  <div>
+    <h2>By max value</h2>
+    <label>max value: <input id="value_max" type="number" value="1000" min="0" step="1"></label>
+    <button id="value_btn">Get Fibonacci numbers <= max</button>
+    <pre id="value_out"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
